@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <title>Sean Suess Website</title>
 
@@ -11,31 +12,59 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+    <div class="navfloat">
+        <p style="text-align: center">
+        <a class="active" href="../">HOME</a>
+        <a href="SculptureTab/" id="sound-exp">Physical Sculpture</a>
+        <a href="AnimationTab/" id="sound-exp">Animations</a>
+        <a href="Digital3DWorkTab/" id="sound-exp">Digital 3D Work</a>
+        </p>
+    </div>
 </head> 
-<style>
-</style>
+
+
+
 <body>
+    <main>
+
     <div id="screen"></div>
     <div id="glare"></div>
     <div id="interlaced"></div>
     
     <h1>Sean Suess's Portfolio</h1>
     <p>Sean Suess Project Hub</p>
-    <img src="images/testimageport.png" alt="My test image" width="960" height="540">
-    <a href="SculptureTab/" id="sound-exp">Physical Sculpture</a>
-    <a href="IllustrationTab/" id="sound-exp">Illustrastions</a>
-    <a href="AnimationTab/" id="sound-exp">Animations</a>
-    <a href="Digital3DWorkTab/" id="sound-exp">Digital 3D Work</a>
 
+    <div class="window" id="welcome-window"> 
+        <header class="header"> WELCOME </header>
+            <div class="container">
+                    <img src="images/testimageport.png" alt="testimg" class="intro-img" width="960" height="540">
+                <div class="inner-window" id="wText">
+                    <header class="inner-header"> Artist Statement </header>
+                    <p>
+                        Hello, welcome to my website! Here you'll find a small compilement of my past art and projects with hopefully more to come. I'm still trying to figure out my own personal style, what works and doesn't for me, and overall what intrigues me. So far, I tend to gravitate towards horror, industrialism, and heavily textured surfaces(often times rust and gore). The design of the website is based off old CRT terminals. I like how organized and easy to read they are their dark backgrounds and bold few colors. I want to include more personalized borders and interface/ui later on in the future, things like a screen border that goes around the enitre webpage, a custom cursor that changes depending on the function needed, and overlapping windows to create some layering. I'm planning on creating a youtube channel where I can post all my personal projects outside of school and link it here aswell.
+                    </p>
+                </div>
+                <div class="inner-window" id="wText">
+                    <header class="inner-header"> Resources That Helped Me Make This Website </header>
+                    <p>
+                        <a href="https://modelviewer.dev">3D Model Import</a>
+                        <a href="https://www.youtube.com/watch?v=w9anB24LQ_U">Image Sliders</a>
+                        <a href="https://css-tricks.com/almanac/properties/b/border-image/">Image Borders</a>
+                        <a href="https://webartisan.info/how-i-made-my-80s-retro-style-homepage-part-1">CRT Design</a>
+                    </p>
+                </div>
+            </div>
 
+    </div>
 
+    <div class="inner-cursor"></div>
+    <div class="outer-cursor"></div>
 
-
-
-
-    <p>hi</p>
     <script> 
       src="sketch.js"
     </script>
+    </main>
 </body>
+</div>
 </html>

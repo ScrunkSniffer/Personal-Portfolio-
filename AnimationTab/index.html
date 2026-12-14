@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <title>Sean Suess Website</title>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.1/dist/p5.sound.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+    <meta charset="utf-8" />
+
+
+    <div class="navfloat2">
+        <p style="text-align: center">
+        <a class="active" href="../">HOME</a>
+        <a href="../SculptureTab/" id="sound-exp">Physical Sculpture</a>
+        <a href="../AnimationTab/" id="sound-exp">Animations</a>
+        <a href="../Digital3DWorkTab/" id="sound-exp">Digital 3D Work</a>
+        </p>
+    </div>
+
+
+  </head>
+  <body>
+    <div id="glare"></div>
+    <div id="interlaced"></div> 
+    <h1>2D Animations</h1>
+
+    <div class="window" id="Baby-Steps-window"> 
+      <header class="header"> Baby Steps </header>
+      <div class="container">
+          <div class="app_container">
+            <div
+               style="padding:56.25% 0 0 0;position:relative;">
+               <iframe src="https://player.vimeo.com/video/1254999581?autopause=0&amp;player_id=0&amp;app_id=58479"
+                frameborder="0" 
+                allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin" 
+                style="position:absolute;top:0;left:0;width:100%;height:100%;" 
+                title="2D Animation 1st Storyboard"
+                class="slide-image">
+              </iframe>
+            </div>
+           <!-- <div class="buttons">
+             <button class="prev" id="prev2">
+                <img src="imagesP2/L_arrow.png" alt="right">
+             </button>
+            <p class="info" id="info2">1/4</p>
+              <button class="next" id="next2">
+                <img src="imagesP2/R_arrow.png" alt="right">
+              </button>
+          </div>-->
+      </div>
+          <div class="inner-window" id="wText2">
+            <header class="inner-header"> Artist Statement </header>
+              <p>
+                 This is a storyboard for my 2D Animation class. Rather than base a story on a single character, I wanted to try to base a story on the environment and use a simple character to explore said environment.
+              </p>
+          </div>
+
+    </div>
+    </div>
+
+
+<div class="window" id="WizOrk-Walking-window"> 
+      <header class="header"> WizOrk Walking </header>
+      <div class="container">
+          <div class="app_container">
+            <img src="Animations/WalkingAniComp.gif" alt="slide images" class="slide-image" id="MetSculp1">
+            <div class="buttons">
+             <!--<button class="prev" id="prev1">
+                <img src="imagesP2/L_arrow.png" alt="right">
+             </button>
+            <p class="info" id="info1">1/4</p>
+              <button class="next" id="next1">
+                <img src="imagesP2/R_arrow.png" alt="right">
+              </button>-->
+          </div>
+      </div>
+          <div class="inner-window" id="wText1">
+            <header class="inner-header"> Artist Statement </header>
+              <p>
+                 This is my first attempt at walk cycles in animation. The two characters are based off of a shit-post story my friend and I came up with consisting of two characters, a huge stupid orc and a naked short wizard. We coined the duo as "WizOrc".
+              </p>
+          </div>
+
+    </div>
+
+
+    <main>
+    </main>
+    <script src="sketch.js" defer> </script>
+  </body>
+</html>

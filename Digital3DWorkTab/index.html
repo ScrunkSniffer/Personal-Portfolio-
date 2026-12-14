@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <title>Sean Suess Website</title>
+
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.1/dist/p5.sound.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+    <meta charset="utf-8" />
+
+
+    <div class="navfloat2">
+        <p style="text-align: center">
+        <a class="active" href="../">HOME</a>
+        <a href="../SculptureTab/" id="sound-exp">Physical Sculpture</a>
+        <a href="../AnimationTab/" id="sound-exp">Animations</a>
+        <a href="../Digital3DWorkTab/" id="sound-exp">Digital 3D Work</a>
+        </p>
+    </div>
+
+
+  </head>
+  <body>
+    <div id="glare"></div>
+    <div id="interlaced"></div> 
+    <h1>Digital 3D Work</h1>
+  
+
+
+
+    <div class="window" id="Grave-Guardian"> 
+      <header class="header"> Grave Guardian </header>
+      <div class="container">
+          <div class="app_container">
+            <model-viewer 
+            alt="Crow Grave Gaurdian" 
+            src="3DAssets/GraveGaurdianWebModel.glb" class="gBird" 
+            ar environment-image="" 
+            poster="" 
+            shadow-intensity="1" 
+            camera-controls 
+            touch-action="pan-y">
+            
+          </model-viewer>
+          </div>
+      
+          <div class="inner-window" id="wText2">
+            <header class="inner-header"> Artist Statement </header>
+              <p>
+                 This work was made for my Intro to 3D Art and Design class. It's my first completed model I made using Blender. I based it off of gargoyles and how they are believed to have been used to ward of evil, thinking that a grave is also something a person would want to have evil far away from.
+              </p>
+          </div>
+
+    </div>
+
+
+    <main>
+    </main>
+    <script src="sketch.js" defer> </script>
+  </body>
+</html>

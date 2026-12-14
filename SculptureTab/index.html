@@ -1,7 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-   <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
+
+    <title>Sean Suess Website</title>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.1/dist/p5.sound.min.js"></script>
 
     <link rel="stylesheet" href="style.css">
@@ -12,27 +16,74 @@
 
     <meta charset="utf-8" />
 
+
+    <div class="navfloat2">
+        <p style="text-align: center">
+        <a class="active" href="../">HOME</a>
+        <a href="../SculptureTab/" id="sound-exp">Physical Sculpture</a>
+        <a href="../AnimationTab/" id="sound-exp">Animations</a>
+        <a href="../Digital3DWorkTab/" id="sound-exp">Digital 3D Work</a>
+        </p>
+    </div>
   </head>
   <body>
     <div id="glare"></div>
     <div id="interlaced"></div> 
-
     <h1>Physical Sculpture</h1>
+  
 
-    <img src="SculptureImages/MetSculp2A.png" alt="" width="300" height="400">
-    <img src="SculptureImages/MetSculp2F.png" alt="" width="300" height="400">
-    <img src="SculptureImages/MetSculp2S.png" alt="" width="300" height="400">
-    <img src="SculptureImages/MetSculp2B.png" alt="" width="300" height="400">
-    
-    <div class="picture">
-      <img id="picOne" height ="400" width = "300" src ="SculptureImages/MetSculp2A.png">
+
+
+    <div class="window" id="Human-Instict-window"> 
+      <header class="header"> Human Instict </header>
+      <div class="container">
+          <div class="app_container">
+            <img src="SculptureImages/MetSculp2A.png" alt="slide images" class="slide-image" id="MetSculp2">
+            <div class="buttons">
+             <button class="prev" id="prev2">
+                <img src="imagesP2/L_arrow.png" alt="right">
+             </button>
+            <p class="info" id="info2">1/4</p>
+              <button class="next" id="next2">
+                <img src="imagesP2/R_arrow.png" alt="right">
+              </button>
+          </div>
+      </div>
+          <div class="inner-window" id="wText2">
+            <header class="inner-header"> Artist Statement </header>
+              <p>
+                 This work is based off the forms and structures found in documentation of the American Industrial Revolution. I see the event itself as a reflection of humanity and how even though the rust, oil, metal, and smoke that makes up the time period is far from anything organic like man, it's still a product of humanities nature.
+              </p>
+          </div>
+    </div>
+  </div>
+<div class="window" id="Open-Book-window"> 
+      <header class="header"> Open Book </header>
+      <div class="container">
+          <div class="app_container">
+            <img src="SculptureImages/MetSculp1A.jpg" alt="slide images" class="slide-image" id="MetSculp1">
+            <div class="buttons">
+             <button class="prev" id="prev1">
+                <img src="imagesP2/L_arrow.png" alt="right">
+             </button>
+            <p class="info" id="info1">1/4</p>
+              <button class="next" id="next1">
+                <img src="imagesP2/R_arrow.png" alt="right">
+              </button>
+          </div>
+      </div>
+          <div class="inner-window" id="wText1">
+            <header class="inner-header"> Artist Statement </header>
+              <p>
+                 This work is made from the compilement of a bunch of scrap found in the metal shop.
+              </p>
+          </div>
+
     </div>
 
-<button class="button" id="imgClickandChange"> Change Picture </button>
 
     <main>
     </main>
-    <script src="sketch.js">
-    </script>
+    <script src="sketch.js" defer> </script>
   </body>
 </html>
